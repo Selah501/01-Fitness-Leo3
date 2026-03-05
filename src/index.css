@@ -1,0 +1,99 @@
+:root {
+  --primary: #FF6B35;
+  --secondary: #2EE779;
+  --bg-dark: #1A1A1A;
+  --white: #FFFFFF;
+  --gray: #888888;
+  font-family: 'Lexend', 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #000000;
+  /* Darker outside to highlight the app */
+  color: var(--white);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#root {
+  width: 100%;
+}
+
+.app-container {
+  background-color: var(--bg-dark);
+  width: 100%;
+  max-width: 480px;
+  /* Standard mobile width */
+  min-height: 100vh;
+  margin: 0 auto;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  font-size: 18px;
+  /* Larger base font */
+}
+
+.character-img {
+  mix-blend-mode: lighten;
+  /* Blend dark backgrounds */
+  filter: brightness(1.1);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 16px;
+  font-family: inherit;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 16px;
+  font-weight: 700;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.neon-orange {
+  color: var(--primary);
+}
+
+.vibrant-mint {
+  color: var(--secondary);
+}
+
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.bg-secondary {
+  background-color: var(--secondary);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
